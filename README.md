@@ -3,16 +3,22 @@
 [![Twitter follow](https://img.shields.io/twitter/follow/benjie_wh?style=social)](https://twitter.com/benjie_wh)
 [![GitHub follow](https://img.shields.io/github/followers/benjiewheeler?style=social)](https://github.com/benjiewheeler)
 
-- I'm Benjie, a mechanical engineer 🔧 and self-taught developer 👨‍💻 living in 🇩🇿
+- I'm Benjie, a mechanical engineer 🔧 and self-taught developer 👨‍💻 from 🇩🇿
 - I've been developing cool stuff for over a decade
-  - starting with HTML, CSS & JS, then PHP, then Node.js, Java (Android), C# (desktop), TypeScript (React & Svelte), and now Go for everything from bots to backends
 - I love blockchain tech and the crypto space, I'm currently interested in Solana
 
 ### Some of my past endeavors
+#### Professional Experience
+- **[pump.vision](https://pump.vision)**: [Lead developer; website & backend] - Trading data aggregator for [@pumpdotfun](https://x.com/pumpdotfun)
+- **[Nova](https://nova.trade)**: [Backend developer] - Trading platform on Solana Blockchain
+- **Kreo**: [Backend developer] - All-in-one trading bot for prediction markets (Polymarket & Kalshi) 
+
+#### Freelance
+- **PnL Discord Bots**: [Creator] - Custom discord bots for displaying profit-and-loss data for various trading teams (Kawaii Labs, OrbitFlare & others)
+- **Trading Bots**: [Creator] - Various custom trading bots for Solana, Raydium and pump.fun & pending sniper detectors
+
+#### Open source
 - **[memobench](https://github.com/benjiewheeler/memobench)**: [Creator] - Tool for benchmarking Solana RPC nodes
-- **[pump.vision](https://pump.vision)**: [Former lead developer of the website] - Trading data aggregator for [@pumpdotfun](https://x.com/pumpdotfun)
-- **PnL Discord Bots**: [Creator] - Custom discord bots for displaying profit-and-loss data for traders (Kawaii Labs, OrbitFlare & others)
-- **Trading Bots**: [Creator] - Various custom trading bots for Solana, Raydium and pump.fun bots & pending sniper detectors
 - **Blockchain Projects**: [Creator] - Various tools and applications across various blockchains
   - **[banano-visualization](https://github.com/benjiewheeler/banano-visualization)**: Tool for visualizing [banano](https://banano.cc/) transactions with D3.js
   - **[farmers-bot](https://github.com/benjiewheeler/farmers-bot)**: Bot for automating claiming/farming actions for Farmers World game on WAX blockchain
