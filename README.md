@@ -11,7 +11,6 @@
 #### Professional Experience
 - **[pump.vision](https://pump.vision)**: [Lead developer; website & backend] - Trading data aggregator for [@pumpdotfun](https://x.com/pumpdotfun)
 - **[Nova](https://nova.trade)**: [Backend developer] - Trading platform on Solana Blockchain
-- **Kreo**: [Backend developer] - All-in-one trading bot for prediction markets (Polymarket & Kalshi) 
 
 #### Freelance
 - **PnL Discord Bots**: [Creator] - Custom discord bots for displaying profit-and-loss data for various trading teams (Kawaii Labs, OrbitFlare & others)
